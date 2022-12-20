@@ -26,5 +26,5 @@
 
 ## Favorites(BONUS):
 1. Display favorite items.(GET)
-2 Adding a favorite item.(POST)
+2. Adding a favorite item.(POST)
 3. Delete favorite items.(DELETE)
