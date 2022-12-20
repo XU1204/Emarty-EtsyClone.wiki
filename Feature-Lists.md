@@ -1,49 +1,30 @@
 ## Product Listings:
-* Display all products.(GET)
-1. On any display screen, product listings should be visibale.
-* Adding a product.(POST)
-1. User can add a product to his/her product listings.
-* Edit products.(UPDATE)
-1. User can edit the information of his/her listed products.
-* Delete products.(DELETE)
-1. User can delete his/her listed products.
+1. Display all product listings.(GET)
+2. Adding a product listing.(POST)
+3. Edit information of product listings.(UPDATE)
+4. Delete products.(DELETE)
 
 ## Shopping Cart:
-* Display all the items.(GET)
-1. When click on the top right cart icon, the items inside shopping cart should be visible.
-* Adding an item.(POST)
-1. User can add a product to the shopping cart.
-* Edit items.(UPDATE)
-1. User can edit the quantity of items inside the shopping cart.
-* Delete items.(DELETE)
-1. User can delete items inside the shopping cart.
+1.  Display all the items in the shopping cart.(GET)
+2. Adding an item to the shopping cart.(POST)
+3. Edit quantity of items in the shopping cart.(UPDATE)
+4. Delete items in the shopping cart.(DELETE)
 
 ## Reviews:
-* Display all the reviews of a specific product.(GET)
-1. When browsing the details of product, user can see all the reviews of this product.
-* Adding a review.(POST)
-1. If the product is not belong to the user, then the user can add a review the product.
-* Edit reviews.(UPDATE)
-1. User can edit the reviews belong to him/her.
-* Delete reviews.(DELETE)
-1. User can delete the reviews belong to him/her.
+1. Display all the reviews of a specific product.(GET)
+2. Adding a review.(POST)
+3. Edit reviews.(UPDATE)
+4. Delete reviews.(DELETE)
 
 ## Search:
-* Display the results of a search.(GET)
-1. Input the key words in the search bar, the related product can be displayed in the window.
+1. Display the results of a search.(GET)
 
 ## Categories(BONUS):
-* Display all categories.(GET)
-1. User can see all categories.
-* Adding a product to a specific category.(POST)
-1. User can add a product to a specific category.
-* Edit products.(UPDATE)
-1. User can change the category of a product from one to another.
+1. Display all categories.(GET)
+2. Adding a product to a specific category.(POST)
+3. Edit products.(UPDATE)
 
 ## Favorites(BONUS):
-* Display favorite items.(GET)
-1. In the dropdown menu of the user, click the facorites button, all the user's favorite items will be displayed.
-* Adding a favorite item.(POST)
-1. User can add a product to his/her favorites.
-* Delete favorite items.(DELETE)
-1. User can delete his/her favorites.
+1. Display favorite items.(GET)
+2 Adding a favorite item.(POST)
+3. Delete favorite items.(DELETE)
