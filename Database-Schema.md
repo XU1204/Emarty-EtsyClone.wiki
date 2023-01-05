@@ -1,1 +1,1 @@
-![Esty clone](https://user-images.githubusercontent.com/107005038/208546631-b66f6ad3-36c3-43dd-9d3f-1547ef484f9c.png)
+![Esty clone](https://user-images.githubusercontent.com/107005038/210821005-ffbc3804-d30b-443c-b506-b2a741c1d0f3.png)
