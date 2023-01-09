@@ -16,15 +16,15 @@
 3. Edit reviews.(UPDATE)
 4. Delete reviews.(DELETE)
 
-## Search:
-1. Display the results of a search.(GET)
+## Favorites:
+1. Display favorite items.(GET)
+2. Adding a favorite item.(POST)
+3. Delete favorite items.(DELETE)
 
 ## Categories(BONUS):
 1. Display all categories.(GET)
 2. Adding a product to a specific category.(POST)
 3. Edit products.(UPDATE)
 
-## Favorites(BONUS):
-1. Display favorite items.(GET)
-2. Adding a favorite item.(POST)
-3. Delete favorite items.(DELETE)
+## Search(BONUS):
+1. Display the results of a search.(GET)
